@@ -1,4 +1,4 @@
-Below are all the functionalities (with XEPs / RFCs) currently supported by the project in 27/04/19:
+Below are all the functionalities currently supported by the project in 27/04/19:
 
 - BOSH/WebSocket support
 - Single-user chat
@@ -16,6 +16,7 @@ Below are all the functionalities (with XEPs / RFCs) currently supported by the 
 - Latest emoji Unicode 11 support (with skin tones and recent emojis support)
 - Chatbox with support to rendering emojis for better text writing
 
+XEPs / RFCs:
 - vCard support (XEP 0054)
 - Typing and chat state notifications (XEP 0085)
 - Server-side archiving and consultation of messages (XEP 0313 and XEP 0059)
