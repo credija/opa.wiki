@@ -20,5 +20,6 @@ XEPs / RFCs:
 - vCard support (XEP 0054)
 - Typing and chat state notifications (XEP 0085)
 - Server-side archiving and consultation of messages (XEP 0313 and XEP 0059)
+ - Note: The client always searches the history on the server, meaning the conversation history is not cached locally.
 
 If you want some funcionality not listed here, please create an Issue for the specific funcionality here: https://github.com/credija/opa/issues
