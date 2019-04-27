@@ -1,17 +1,23 @@
-Below are all the functionalities (XEPs / RFCs) currently supported by the project in 27/04/19:
+Below are all the functionalities (with XEPs / RFCs) currently supported by the project in 27/04/19:
 
+- BOSH/WebSocket support
 - Single-user chat
-- Contacts (separated by groups)
-- vCard support (XEP 0054)
+- Contacts (organized by groups)
 - Chat statuses (online, busy, away)
-- Typing and chat state notifications (XEP 0085)
-- Server-side archiving of messages (XEP 0313)
 - Day/Night themes
+- Browser tab icon notification when has a new message
 - Desktop notifications
 - Sound notifications
-- Avatar change in interface
+- Avatar change/delete in interface
 - Contacts avatar downloaded on demand
 - Translated into 3 languages (help wanted: https://github.com/credija/opa#internationalization)
 - Change language in real-time
+- Responsive for desktop screens (up to 1024x768)
+- Latest emoji Unicode 11 support (with skin tones and recent emojis support)
+- Chatbox with support to rendering emojis for better text writing
+
+- vCard support (XEP 0054)
+- Typing and chat state notifications (XEP 0085)
+- Server-side archiving and consultation of messages (XEP 0313 and XEP 0059)
 
 If you want some funcionality not listed here, please create an Issue for the specific funcionality here: https://github.com/credija/opa/issues
